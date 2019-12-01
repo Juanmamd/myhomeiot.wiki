@@ -6,6 +6,9 @@
 
 * Sonoff mini para control de luces e interruptores, personalizándolos con Tasmota o ESPHome
 * Sonoff basic, personalizado con Tasmota y ESPHome para sensores ambientales conectados a corriente AC. Por lo tanto no es fácil moverlos de un sitio a otro, al tener que estar conectado.
+
+**Dispositivos DiY**
+
 * ESP8266/ESP32 para construir sensores ambientales alimentados por baterías que puedan colocarse en sitios distintos.
 * ESP32 + camara web, para videovigilancia y reconocimiento de imágenes
 * Receptor y emisor de RF 433Mhz, para integrarnos con dispositivos con esta tecnología. Alarmas analógicas, mandos a distancia, estaciones climáticas, lectores de consumo, etc
