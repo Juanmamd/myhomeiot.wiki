@@ -2,7 +2,7 @@
 
 * Servidor principal: Raspberry Pi (3 ó 4). También podría ser cualquier miniPC, como veremos más adelante intentaremos ser agnósticos con el hardware
 
-** Dispositivos comerciales. **
+**Dispositivos comerciales**
 
 * Sonoff mini para control de luces e interruptores, personalizándolos con Tasmota o ESPHome
 * Sonoff basic, personalizado con Tasmota y ESPHome para sensores ambientales conectados a corriente AC. Por lo tanto no es fácil moverlos de un sitio a otro, al tener que estar conectado.
