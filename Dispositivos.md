@@ -1,0 +1,20 @@
+Raspberry Pi 3 o 4 (o dispositivo similar)
+- Conexión LAN al router ADSL
+- Emite una SSID específica para dispositivos domóticos. Así se aisla la red WIFI de usuarios de la de dispositivos
+- Conectado por HDMI a la TV para controlarla
+- Posible micrófono para un asistente por voz
+- Dongle de radio para capturar eventos 433Mhz. Posiblemente para emitir comandos 433 Mhz también.
+
+Sonoff con tasmota
+- Sonoff mini para control de luces e interruptores
+  - Detector de movimiento por microondas rcwl-0516 conectado al Sonoff
+  - Resistencia LDR conectado al rcwl-0516 para regular tener en cuenta la iluminación
+- Sonoff basic con DHT11/DHT22 y LDR para monitorización ambiental y control de algún dispositivo
+- Sonoff DHT16 para control del depósito de agua, mediante lectura de la temperatura y control de la resistencia para calentar.
+
+ESP8266/ESP32
+- Dispositivos en cajas DIY con sensores varios:
+  - DHT11/DHT22 para temperatura y humedad
+  - rcwl-0516 para detección de personas
+  - LDR para lectura de iluminación
+  - 
