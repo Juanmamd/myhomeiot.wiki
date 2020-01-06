@@ -8,7 +8,7 @@ Raspberry Pi 3 o 4 (o dispositivo similar)
 Sonoff con tasmota o ESPHome
 - Sonoff mini para control de luces e interruptores
   - Detector de movimiento por microondas rcwl-0516 conectado al Sonoff
-  - Resistencia LDR conectado al rcwl-0516 para regular tener en cuenta la iluminación
+  - Resistencia LDR conectado al rcwl-0516 para tener en cuenta la iluminación. No se tendrá el dato de iluminación en el sonoff, la LDR solo sirve para regular cuándo se activa el RCWL.
 - Sonoff basic con DHT11/DHT22 y LDR para monitorización ambiental y control de algún dispositivo
 - Sonoff DHT16 para control del depósito de agua, mediante lectura de la temperatura y control de la resistencia para calentar.
 
